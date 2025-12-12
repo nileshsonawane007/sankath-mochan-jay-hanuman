@@ -1,0 +1,94 @@
+/* Wrapper */
+#store-availability {
+  background: #ffffff;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.store-availability-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* Each location box */
+.location-item {
+  border-bottom: 1px solid #e6e6e6;
+  padding: 18px 0;
+}
+
+.location-item:last-child {
+  border-bottom: none;
+}
+
+/* Header layout */
+.location-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+/* LEFT SIDE: Radio + details */
+.location-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-width: 65%;
+  position: relative;
+  padding-left: 25px;
+}
+
+/* Radio button aligned left */
+.location-info .mulit-location-radio {
+  position: absolute;
+  top: 0;
+  left: 0;
+  margin: 0;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.location-name {
+  font-size: 17px;
+  font-weight: 600;
+  margin-top: -2px;
+}
+
+.location-address,
+.location-phone {
+  font-size: 13px;
+  color: #555;
+  line-height: 1.4;
+}
+
+/* RIGHT SIDE: Stock status */
+.location-status {
+  text-align: right;
+  min-width: 120px;
+}
+
+.status-badge {
+  padding: 4px 12px;
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+  margin-bottom: 6px;
+}
+
+.inventory-count div {
+  font-size: 13px;
+  color: #444;
+  font-weight: 500;
+}
+
+/* Shipping info */
+.shipping-info {
+  font-size: 14px;
+  color: #444;
+  margin-top: 15px;
+}

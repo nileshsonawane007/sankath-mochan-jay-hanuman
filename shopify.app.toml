@@ -1,0 +1,35 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "41658a1eb26057e4e7d4dbc69708cc8c"
+name = "Multilocation App"
+application_url = "https://fares-cooler-forever-cameras.trycloudflare.com/"
+embedded = true
+handle = "multilocation-app-1"
+
+[build]
+automatically_update_urls_on_dev = true
+
+[webhooks]
+api_version = "2025-10"
+
+  [[webhooks.subscriptions]]
+  topics = [ "app/uninstalled" ]
+  uri = "/webhooks/app/uninstalled"
+
+  [[webhooks.subscriptions]]
+  topics = [ "app/scopes_update" ]
+  uri = "/webhooks/app/scopes_update"
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "read_assigned_fulfillment_orders,read_customers,read_delivery_customizations,read_fulfillments,read_inventory,read_locations,read_markets,read_merchant_managed_fulfillment_orders,read_orders,read_products,read_script_tags,read_shipping,read_themes,read_third_party_fulfillment_orders,unauthenticated_read_checkouts,unauthenticated_read_content,unauthenticated_read_product_inventory,unauthenticated_read_product_listings,unauthenticated_write_checkouts,write_assigned_fulfillment_orders,write_delivery_customizations,write_fulfillment_constraint_rules,write_fulfillments,write_inventory,write_merchant_managed_fulfillment_orders,write_price_rules,write_products,write_script_tags,write_themes,write_third_party_fulfillment_orders,read_orders,write_orders"
+
+[auth]
+redirect_urls = [
+  "https://fares-cooler-forever-cameras.trycloudflare.com/auth/callback",
+  "https://fares-cooler-forever-cameras.trycloudflare.com/auth/shopify/callback",
+  "https://fares-cooler-forever-cameras.trycloudflare.com/api/auth/callback"
+]
+
+[pos]
+embedded = false
